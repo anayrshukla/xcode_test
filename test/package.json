@@ -1,0 +1,27 @@
+{
+  "name": "test",
+  "private": true,
+  "version": "0.0.1",
+  "description": "A Shop Mini with WebView and Vite",
+  "main": "index.tsx",
+  "scripts": {
+    "start": "shop-minis dev",
+    "ios:open": "open -a Simulator && xcrun simctl bootstatus booted -b && xcrun simctl openurl booted http://$(ipconfig getifaddr en0 || ipconfig getifaddr en1):5173",
+    "ios": "npm run ios:open",
+    "ios:dev": "npm start & sleep 3 && npm run ios:open"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.8",
+    "@types/react": "^18.2.43",
+    "@types/react-dom": "^18.2.17",
+    "@vitejs/plugin-react": "^4.2.1",
+    "tailwindcss": "^4.1.8",
+    "typescript": "^5.8.3",
+    "@shopify/shop-minis-cli": "0.0.174"
+  },
+  "dependencies": {
+    "@shopify/shop-minis-react": "0.0.29",
+    "react": "18.2.0",
+    "react-dom": "18.2.0"
+  }
+}

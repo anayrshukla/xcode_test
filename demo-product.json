@@ -1,0 +1,30 @@
+{
+  "shopId": "gid://shopify/Shop/1234567890",
+  "product": {
+    "id": "gid://shopify/Product/9876543210",
+    "title": "Demo Hoodie",
+    "featuredImage": {
+      "id": "gid://shopify/Image/111",
+      "altText": "Demo Hoodie front",
+      "url": "https://cdn.shopify.com/s/files/1/0000/0000/0000/files/demo-hoodie.jpg"
+    },
+    "defaultVariant": {
+      "id": "gid://shopify/ProductVariant/222",
+      "isFavorited": false,
+      "image": {
+        "id": "gid://shopify/Image/111",
+        "altText": "Demo Hoodie front",
+        "url": "https://cdn.shopify.com/s/files/1/0000/0000/0000/files/demo-hoodie.jpg"
+      },
+      "price": {
+        "amount": 49.99,
+        "currencyCode": "USD"
+      },
+      "compareAtPrice": {
+        "amount": 69.99,
+        "currencyCode": "USD"
+      }
+    }
+  }
+}
+
